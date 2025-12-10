@@ -1,0 +1,5 @@
+# itsLib - Görselleştirme Bağımlılıkları
+# Yüklemek için: pip install -r requirements-viz.txt
+
+matplotlib>=3.5.0
+numpy>=1.21.0

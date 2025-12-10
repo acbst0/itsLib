@@ -1,0 +1,9 @@
+# itsLib - Temel Bağımlılıklar
+
+requests>=2.28.0
+urllib3>=1.26.0
+
+# Görselleştirme (Opsiyonel)
+# Yüklemek için: pip install -r requirements.txt
+# matplotlib>=3.5.0
+# numpy>=1.21.0
